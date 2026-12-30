@@ -1,0 +1,31 @@
+{
+  "model": "pp_openpose_s778",
+  "group": "POSE",
+  "stage": "S-train",
+  "metric": "joint_F1",
+  "value": 0.9983100707266696,
+  "baseline": 0.6714652312699505,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.7715
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 22:11:21",
+  "extra": {
+    "params": 2199562,
+    "data": "synthetic",
+    "light_reimplementation": true,
+    "seed": 778,
+    "bs": 16,
+    "simple_reference": 0.6714652312699505,
+    "train_min": 5.8,
+    "peak_vram_gb": 1.07,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 2.740060562975705,
+  "last10_loss": 0.03633025960996747,
+  "steps": 12000,
+  "gpu_h": 0.096,
+  "end": "2026-12-30 22:17:07"
+}
