@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "pp_openpose_model.pth",
+      "run": "pp_openpose",
+      "sha256": "774bbf0403c6e68334e83c4b4cfd669bd215ca2920e63a0bdd5a3616cd630516",
+      "mb": 8.9
+    }
+  ]
+}
